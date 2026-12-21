@@ -1,0 +1,6 @@
+{
+  "name": "CaterWise",
+  "description": "Zero Waste, More Money — Alat bantu prediksi porsi katering prasmanan berbasis data historis untuk mengurangi food waste dan menghemat biaya produksi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
